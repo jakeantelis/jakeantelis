@@ -10,7 +10,7 @@
 ## Apps
 
 - 🍵 **[Matcha](https://github.com/jakeantelis/Matcha)**: keeps your Mac awake. A quiet menu bar switch for when sleep gets in the way.
-- 🪷 **[Tarn](https://github.com/jakeantelis/Tarn)**: a calm focus and breathing timer for macOS.
+- 🪷 **[Tarn](https://github.com/jakeantelis/Tarn)**: a calm focus and breathing timer for iOS, macOS and Android.
 
 ## Elsewhere
 
