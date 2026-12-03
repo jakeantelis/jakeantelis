@@ -23,7 +23,7 @@ Keeps your Mac awake for builds, exports and AI coding agents. A quiet menu bar 
 
 ### 🪷 [Tarn](https://github.com/jakeantelis/Tarn)
 
-A calm focus and breathing timer for iOS, macOS and Android.
+A calm app for focus, guided breathing and meditation, on Mac, iPhone, iPad and Android. Pomodoro rounds, six breathing rhythms with an optional calm voice, and 5 to 20 minute guided meditations over nature sounds. Free, with no account and no tracking.
 
 ## Elsewhere
 
