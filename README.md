@@ -13,7 +13,7 @@
 
 ### ⚡ [Winslow](https://github.com/jakeantelis/winslow)
 
-A free dashboard for your Tesla: trips, charging costs, lease pacing and battery health. You run your own copy on your own free Cloudflare account, so your data stays yours. Read-only, and it never wakes the car.
+A free dashboard for your Tesla, leased, financed or owned: trips, charging, true cost per mile, battery health, recalls and alerts. You run your own copy on your own free Cloudflare account, so your data stays yours. Read-only, and it never wakes the car.
 
 [Try the live demo](https://antelislabs.com/winslow-demo/) · [Set it up](https://github.com/jakeantelis/winslow#readme) · [About](https://antelislabs.com/winslow)
 
