@@ -17,13 +17,13 @@ A free dashboard for your Tesla: trips, charging costs, lease pacing and battery
 
 [Try the live demo](https://antelislabs.com/winslow-demo/) · [Set it up](https://github.com/jakeantelis/winslow#readme) · [About](https://antelislabs.com/winslow)
 
-### 🍵 [Matcha](https://github.com/jakeantelis/Matcha)
-
-Keeps your Mac awake for builds, exports and AI coding agents. A quiet menu bar switch, plus a CLI and an agent skill.
-
 ### 🪷 [Tarn](https://github.com/jakeantelis/Tarn)
 
 A calm app for focus, guided breathing and meditation, on Mac, iPhone, iPad and Android. Pomodoro rounds, six breathing rhythms with an optional calm voice, and 5 to 20 minute guided meditations over nature sounds. Free, with no account and no tracking.
+
+### 🍵 [Matcha](https://github.com/jakeantelis/Matcha)
+
+Keeps your Mac awake for builds, exports and AI coding agents. A quiet menu bar switch, plus a CLI and an agent skill.
 
 ## Elsewhere
 
