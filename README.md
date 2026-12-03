@@ -5,12 +5,25 @@
 ![Swift](https://img.shields.io/badge/-Swift-FA7343?style=flat-square&logo=swift&logoColor=white)
 ![macOS](https://img.shields.io/badge/-macOS-000000?style=flat-square&logo=apple&logoColor=white)
 ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Cloudflare Workers](https://img.shields.io/badge/-Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
 ![Audio](https://img.shields.io/badge/-Audio-7fb8c9?style=flat-square&logo=soundcloud&logoColor=white)
 
-## Apps
+## Projects
 
-- 🍵 **[Matcha](https://github.com/jakeantelis/Matcha)**: keeps your Mac awake. A quiet menu bar switch for when sleep gets in the way.
-- 🪷 **[Tarn](https://github.com/jakeantelis/Tarn)**: a calm focus and breathing timer for iOS, macOS and Android.
+### ⚡ [Winslow](https://github.com/jakeantelis/winslow)
+
+A free dashboard for your Tesla: trips, charging costs, lease pacing and battery health. You run your own copy on your own free Cloudflare account, so your data stays yours. Read-only, and it never wakes the car.
+
+[Try the live demo](https://antelislabs.com/winslow-demo/) · [Set it up](https://github.com/jakeantelis/winslow#readme) · [About](https://antelislabs.com/winslow)
+
+### 🍵 [Matcha](https://github.com/jakeantelis/Matcha)
+
+Keeps your Mac awake for builds, exports and AI coding agents. A quiet menu bar switch, plus a CLI and an agent skill.
+
+### 🪷 [Tarn](https://github.com/jakeantelis/Tarn)
+
+A calm focus and breathing timer for iOS, macOS and Android.
 
 ## Elsewhere
 
