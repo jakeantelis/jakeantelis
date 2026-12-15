@@ -33,6 +33,6 @@ Keeps your Mac awake for builds, exports and AI coding agents. A quiet menu bar 
 
 ## Elsewhere
 
-- 🛡️ **[StillSentry.com](https://stillsentry.com)**: free personal-use Mac security app (Open Beta), [50 offline browser tools](https://stillsentry.com/tools/), and [free scam-spotting training](https://stillsentry.com/training/) — zero accounts, zero cookies.
+- 🛡️ **[StillSentry.com](https://stillsentry.com)**: free personal-use Mac security apps, [50 offline browser tools](https://stillsentry.com/tools/), and [deep, free practical security training](https://stillsentry.com/training/) (31 lessons, 35 swipe cards, 105 guides) — zero accounts, zero cookies.
 - 🧪 **[AntelisLabs.com](https://antelislabs.com)**: a software company.
 - 🎵 **[JakeAntelis.com](https://jakeantelis.com)**: music and production.
