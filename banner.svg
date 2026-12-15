@@ -62,20 +62,20 @@
 
   <!-- Studio focus pills (no resume language list) -->
   <g font-family="-apple-system,BlinkMacSystemFont,Inter,Segoe UI,sans-serif" font-size="11.5" font-weight="600">
-    <rect x="200" y="156" width="124" height="26" rx="13" fill="#0e161f" fill-opacity="0.9" stroke="#3a4c5c" stroke-width="1"/>
-    <text x="262" y="173" text-anchor="middle" fill="#d2dee8">Security &amp; Privacy</text>
+    <rect x="200" y="156" width="108" height="26" rx="13" fill="#0e161f" fill-opacity="0.9" stroke="#3a4c5c" stroke-width="1"/>
+    <text x="254" y="173" text-anchor="middle" fill="#d2dee8">Cybersecurity</text>
 
-    <rect x="332" y="156" width="106" height="26" rx="13" fill="#0e161f" fill-opacity="0.9" stroke="#3a4c5c" stroke-width="1"/>
-    <text x="385" y="173" text-anchor="middle" fill="#d2dee8">Audio &amp; Music</text>
+    <rect x="316" y="156" width="102" height="26" rx="13" fill="#0e161f" fill-opacity="0.9" stroke="#3a4c5c" stroke-width="1"/>
+    <text x="367" y="173" text-anchor="middle" fill="#d2dee8">IT &amp; Advisory</text>
 
-    <rect x="446" y="156" width="114" height="26" rx="13" fill="#0e161f" fill-opacity="0.9" stroke="#3a4c5c" stroke-width="1"/>
-    <text x="503" y="173" text-anchor="middle" fill="#d2dee8">Apps &amp; Utilities</text>
+    <rect x="426" y="156" width="106" height="26" rx="13" fill="#0e161f" fill-opacity="0.9" stroke="#3a4c5c" stroke-width="1"/>
+    <text x="479" y="173" text-anchor="middle" fill="#d2dee8">Audio &amp; Music</text>
 
-    <rect x="568" y="156" width="120" height="26" rx="13" fill="#0e161f" fill-opacity="0.9" stroke="#3a4c5c" stroke-width="1"/>
-    <text x="628" y="173" text-anchor="middle" fill="#d2dee8">Audio Forensics</text>
+    <rect x="540" y="156" width="114" height="26" rx="13" fill="#0e161f" fill-opacity="0.9" stroke="#3a4c5c" stroke-width="1"/>
+    <text x="597" y="173" text-anchor="middle" fill="#d2dee8">Apps &amp; Utilities</text>
 
-    <rect x="696" y="156" width="156" height="26" rx="13" fill="#122638" fill-opacity="0.92" stroke="#3d8bff" stroke-opacity="0.75" stroke-width="1"/>
-    <text x="774" y="173" text-anchor="middle" fill="#9fd3e2">+ whatever sparks next</text>
+    <rect x="662" y="156" width="156" height="26" rx="13" fill="#122638" fill-opacity="0.92" stroke="#3d8bff" stroke-opacity="0.75" stroke-width="1"/>
+    <text x="740" y="173" text-anchor="middle" fill="#9fd3e2">+ whatever sparks next</text>
   </g>
 
   <rect x="0.75" y="0.75" width="958.5" height="224.5" rx="17.5" fill="none" stroke="#7fb8c9" stroke-opacity="0.28" stroke-width="1.2"/>
