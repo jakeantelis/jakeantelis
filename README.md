@@ -11,6 +11,12 @@
 
 ## Projects
 
+### ⏸️ [Heed](https://github.com/jakeantelis/heed-explain)
+
+Pause. Look closer. A free, MIT open-source, offline-first Mac app (plus static web app and zero-network browser extension) that underlines scam clues in messages, links, screenshots, PDFs, files, commands, and live calls — clues, never verdicts, with nothing saved or sent.
+
+[Download for Mac](https://github.com/jakeantelis/heed-explain/releases/latest) · [Source](https://github.com/jakeantelis/heed-explain) · [About](https://stillsentry.com/heed/)
+
 ### ⚡ [Winslow](https://github.com/jakeantelis/winslow)
 
 A free, open-source dashboard for your Tesla, leased, financed or owned: trips, charging, estimated cost per mile, battery health, recalls, alerts and more. Hosted on your own Cloudflare account, so your data stays yours. Read-only, and it never wakes the car.
@@ -27,5 +33,6 @@ Keeps your Mac awake for builds, exports and AI coding agents. A quiet menu bar 
 
 ## Elsewhere
 
+- 🛡️ **[StillSentry.com](https://stillsentry.com)**: free personal-use Mac security app (Open Beta), [50 offline browser tools](https://stillsentry.com/tools/), and [free scam-spotting training](https://stillsentry.com/training/) — zero accounts, zero cookies.
 - 🧪 **[AntelisLabs.com](https://antelislabs.com)**: a software company.
 - 🎵 **[JakeAntelis.com](https://jakeantelis.com)**: music and production.
