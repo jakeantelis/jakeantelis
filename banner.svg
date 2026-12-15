@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 176" width="960" height="176" role="img" aria-label="Jake Antelis — Founder, Antelis Labs. Calm, local-first software in security, utilities, audio, and music.">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="60%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <radialGradient id="pglow" cx="84%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#4574f5" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#4574f5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pglow2" cx="12%" cy="92%" r="45%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="960" height="176" rx="16" fill="url(#pbg)" stroke="#243044" stroke-width="1.2"/>
+  <rect width="960" height="176" rx="16" fill="url(#pglow)"/>
+  <rect width="960" height="176" rx="16" fill="url(#pglow2)"/>
+
+  <!-- Eyebrow -->
+  <text x="36" y="42" font-family="-apple-system,BlinkMacSystemFont,Inter,Segoe UI,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" fill="#7aa2ff">ANTELIS LABS LLC</text>
+
+  <!-- Main heading -->
+  <text x="36" y="80" font-family="-apple-system,BlinkMacSystemFont,Inter,Segoe UI,sans-serif" font-size="30" font-weight="700" letter-spacing="-0.5" fill="#f3f6fc">Jake Antelis</text>
+  <text x="36" y="106" font-family="-apple-system,BlinkMacSystemFont,Inter,Segoe UI,sans-serif" font-size="15" fill="#9fb0c9">Building calm, local-first software in security, utilities, and audio — plus making music.</text>
+
+  <!-- Subtle monochrome stack pills -->
+  <g font-family="-apple-system,BlinkMacSystemFont,Inter,Segoe UI,sans-serif" font-size="11.5" font-weight="600" fill="#cbd7ea">
+    <rect x="36" y="126" width="58" height="24" rx="12" fill="#182234" stroke="#2c3b56" stroke-width="1"/>
+    <text x="65" y="142" text-anchor="middle">Swift</text>
+
+    <rect x="102" y="126" width="72" height="24" rx="12" fill="#182234" stroke="#2c3b56" stroke-width="1"/>
+    <text x="138" y="142" text-anchor="middle">macOS</text>
+
+    <rect x="182" y="126" width="52" height="24" rx="12" fill="#182234" stroke="#2c3b56" stroke-width="1"/>
+    <text x="208" y="142" text-anchor="middle">C++</text>
+
+    <rect x="242" y="126" width="88" height="24" rx="12" fill="#182234" stroke="#2c3b56" stroke-width="1"/>
+    <text x="286" y="142" text-anchor="middle">JavaScript</text>
+
+    <rect x="338" y="126" width="140" height="24" rx="12" fill="#182234" stroke="#2c3b56" stroke-width="1"/>
+    <text x="408" y="142" text-anchor="middle">Cloudflare Workers</text>
+
+    <rect x="486" y="126" width="64" height="24" rx="12" fill="#182234" stroke="#2c3b56" stroke-width="1"/>
+    <text x="518" y="142" text-anchor="middle">Audio</text>
+  </g>
+
+  <!-- Minimal geometric accent on right -->
+  <g transform="translate(848, 48)" opacity="0.9">
+    <rect x="0" y="0" width="76" height="76" rx="18" fill="#141e30" stroke="#31466d" stroke-width="1.2"/>
+    <path d="M 22 50 L 38 22 L 54 50" fill="none" stroke="#7aa2ff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="28" y1="42" x2="48" y2="42" stroke="#cbd7ea" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+</svg>
