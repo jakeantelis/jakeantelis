@@ -1,5 +1,5 @@
 <p>
-  <img src="banner.svg" alt="Jake Antelis — Antelis Labs. Building tools, apps and experiments across security, audio, utilities, and music." width="100%">
+  <img src="banner.svg" alt="Jake Antelis — Building tools, apps and experiments across technology, security, audio, and music." width="100%">
 </p>
 
 ## Open-Source Builds
@@ -28,13 +28,11 @@ Keeps your Mac awake for builds, exports, and AI coding agents — a quiet menu 
 
 [Source &amp; Downloads](https://github.com/jakeantelis/Matcha) · [antelislabs.com/matcha](https://antelislabs.com/matcha)
 
-<p>
-  <img src="assets/wave-divider.svg" alt="" width="100%">
-</p>
+---
 
 ## Around the Lab &amp; Beyond
 
-- **[AntelisLabs.com](https://antelislabs.com)** — Independent software studio: security, audio, utilities, and new experiments.
-- **[StillSentry.com](https://stillsentry.com)** — Free personal-use Mac security apps, [57 offline browser tools](https://stillsentry.com/tools/), and [deep, free practical security training](https://stillsentry.com/training/) (31 lessons, 35 swipe cards, 106 guides) — zero accounts, zero cookies.
-- **[Antelis.fyi](https://antelis.fyi)** — Advisory, security &amp; music-software consulting, audio forensics, executive briefings, and custom builds.
-- **[JakeAntelis.com](https://jakeantelis.com)** — Music, production, sound design, and studio work.
+- **[AntelisLabs.com](https://antelislabs.com)** — Independent software studio: technology, security, audio, utilities, and new experiments.
+- **[StillSentry.com](https://stillsentry.com)** — Free personal-use Mac security apps, [offline browser tools](https://stillsentry.com/tools/), and [deep, free practical security training](https://stillsentry.com/training/) (lessons, interactive swipe cards, and plain-English guides) — zero accounts, zero cookies — plus [enterprise &amp; team deployments](https://stillsentry.com/enterprise/).
+- **[Antelis.fyi](https://antelis.fyi)** — Advisory, IT &amp; security consulting, executive briefings, and custom builds.
+- **[JakeAntelis.com](https://jakeantelis.com)** — Music, production, sound design, audio training, and audio plugin/software consulting, testing, QC &amp; custom builds.
