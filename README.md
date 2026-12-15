@@ -36,5 +36,5 @@ Keeps your Mac awake for builds, exports, and AI coding agents — a quiet menu 
 
 - **[AntelisLabs.com](https://antelislabs.com)** — Independent software studio: security, audio, utilities, and new experiments.
 - **[StillSentry.com](https://stillsentry.com)** — Free personal-use Mac security apps, [57 offline browser tools](https://stillsentry.com/tools/), and [deep, free practical security training](https://stillsentry.com/training/) (31 lessons, 35 swipe cards, 106 guides) — zero accounts, zero cookies.
-- **[Antelis.fyi](https://antelis.fyi)** — Advisory, security consulting, executive briefings, and custom builds.
-- **[JakeAntelis.com](https://jakeantelis.com)** — Music, production, and sound design.
+- **[Antelis.fyi](https://antelis.fyi)** — Advisory, security &amp; music-software consulting, audio forensics, executive briefings, and custom builds.
+- **[JakeAntelis.com](https://jakeantelis.com)** — Music, production, sound design, and studio work.
