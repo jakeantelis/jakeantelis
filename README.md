@@ -1,39 +1,34 @@
-# Hi, I'm Jake 👋
+<p>
+  <img src="banner.svg" alt="Jake Antelis — Antelis Labs LLC. Building calm, local-first software in security, utilities, and audio — plus making music." width="100%">
+</p>
 
-🛠️ Building calm, local-first software — security, utilities, and audio · 🎵 Making music
+## Open-Source Projects
 
-![Swift](https://img.shields.io/badge/-Swift-FA7343?style=flat-square&logo=swift&logoColor=white)
-![macOS](https://img.shields.io/badge/-macOS-000000?style=flat-square&logo=apple&logoColor=white)
-![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Cloudflare Workers](https://img.shields.io/badge/-Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
-![Audio](https://img.shields.io/badge/-Audio-7fb8c9?style=flat-square&logo=soundcloud&logoColor=white)
+### [Heed](https://github.com/jakeantelis/heed-explain) &nbsp;`Security · macOS · Web · MIT`
 
-## Projects
+*Pause. Look closer.* Free, offline-first Mac app (plus static web app and zero-network browser extension) that underlines scam clues in messages, links, screenshots, PDFs, files, commands, and live calls — clues, never verdicts, with nothing saved or sent.
 
-### ⏸️ [Heed](https://github.com/jakeantelis/heed-explain)
+[Download for Mac](https://github.com/jakeantelis/heed-explain/releases/latest) · [Source](https://github.com/jakeantelis/heed-explain) · [Overview](https://stillsentry.com/heed/)
 
-*Pause. Look closer.* A free, MIT open-source, offline-first Mac app (plus static web app and zero-network browser extension) that underlines scam clues in messages, links, screenshots, PDFs, files, commands, and live calls — clues, never verdicts, with nothing saved or sent.
+### [Winslow](https://github.com/jakeantelis/winslow) &nbsp;`Tesla · Cloudflare Workers`
 
-[Download for Mac](https://github.com/jakeantelis/heed-explain/releases/latest) · [Source](https://github.com/jakeantelis/heed-explain) · [About](https://stillsentry.com/heed/)
+Free, open-source dashboard for your Tesla (leased, financed, or owned): trips, charging, estimated cost per mile, battery health, recalls, and alerts. Hosted on your own Cloudflare account so your data stays yours. Read-only, and never wakes the car.
 
-### ⚡ [Winslow](https://github.com/jakeantelis/winslow)
+[Live demo](https://antelislabs.com/winslow-demo/) · [Setup](https://github.com/jakeantelis/winslow#readme) · [About](https://antelislabs.com/winslow)
 
-A free, open-source dashboard for your Tesla (leased, financed, or owned): trips, charging, estimated cost per mile, battery health, recalls, and alerts. Hosted on your own Cloudflare account, so your data stays yours. Read-only, and never wakes the car.
+### [Tarn](https://github.com/jakeantelis/Tarn) &nbsp;`Focus · macOS · iOS · Android`
 
-[Try the live demo](https://antelislabs.com/winslow-demo/) · [Set it up](https://github.com/jakeantelis/winslow#readme) · [About](https://antelislabs.com/winslow)
+A calm app for focus, guided breathing, and meditation. Pomodoro rounds, six breathing rhythms with an optional calm voice, and 5–20 minute guided meditations over nature sounds. Free, with no account and no tracking.
 
-### 🪷 [Tarn](https://github.com/jakeantelis/Tarn)
-
-A calm app for focus, guided breathing, and meditation on Mac, iPhone, iPad, and Android. Pomodoro rounds, six breathing rhythms with an optional calm voice, and 5–20 minute guided meditations over nature sounds. Free, no account, no tracking.
-
-### 🍵 [Matcha](https://github.com/jakeantelis/Matcha)
+### [Matcha](https://github.com/jakeantelis/Matcha) &nbsp;`Utility · macOS · CLI`
 
 Keeps your Mac awake for builds, exports, and AI coding agents. A quiet menu bar switch, plus a CLI (`matchactl`) and an agent skill.
 
+---
+
 ## Elsewhere
 
-- 🛡️ **[StillSentry.com](https://stillsentry.com)** — free personal-use Mac security apps, [57 offline browser tools](https://stillsentry.com/tools/), and [deep, free practical security training](https://stillsentry.com/training/) (31 lessons, 35 swipe cards, 106 guides) — zero accounts, zero cookies.
-- 🧭 **[Antelis.fyi](https://antelis.fyi)** — advisory, security consulting, executive briefings, and custom builds.
-- 🧪 **[AntelisLabs.com](https://antelislabs.com)** — independent software studio.
-- 🎵 **[JakeAntelis.com](https://jakeantelis.com)** — music and production.
+- **[StillSentry.com](https://stillsentry.com)** — Free personal-use Mac security apps, [57 offline browser tools](https://stillsentry.com/tools/), and [deep, free practical security training](https://stillsentry.com/training/) (31 lessons, 35 swipe cards, 106 guides) — zero accounts, zero cookies.
+- **[Antelis.fyi](https://antelis.fyi)** — Advisory, security consulting, executive briefings, and custom builds.
+- **[AntelisLabs.com](https://antelislabs.com)** — Independent software studio.
+- **[JakeAntelis.com](https://jakeantelis.com)** — Music and production.
