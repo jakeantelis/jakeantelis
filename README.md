@@ -13,7 +13,7 @@
 
 <h3><img src="assets/heed.png" width="26" height="26" align="absmiddle" alt=""> &nbsp;<a href="https://github.com/jakeantelis/heed-explain">Heed</a> &nbsp;<code>Security · macOS · Web · MIT</code></h3>
 
-*Pause. Look closer.* Free, offline-first Mac app (plus static web app and zero-network browser extension) that underlines scam clues in messages, links, screenshots, PDFs, files, commands, and live calls — clues, never verdicts, with nothing saved or sent.
+*Pause. Look closer.* Free, offline-first Mac app (plus static web app and zero-network browser extension) that underlines warning signs in messages, links, screenshots, PDFs, files, commands, and live calls — clues, never verdicts, with nothing saved or sent.
 
 [Download for Mac](https://github.com/jakeantelis/heed-explain/releases/latest) · [Source](https://github.com/jakeantelis/heed-explain) · [stillsentry.com/heed](https://stillsentry.com/heed/)
 
