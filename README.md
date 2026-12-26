@@ -2,6 +2,13 @@
   <img src="banner.svg" alt="Jake Antelis — Building tools, apps and experiments across technology, security, audio, and music." width="100%">
 </p>
 
+<p align="center">
+  <a href="https://antelislabs.com">Technology</a> &nbsp;·&nbsp;
+  <a href="https://stillsentry.com">Cybersecurity</a> &nbsp;·&nbsp;
+  <a href="https://antelis.fyi">IT &amp; Advisory</a> &nbsp;·&nbsp;
+  <a href="https://jakeantelis.com">Audio &amp; Music</a>
+</p>
+
 ## Open-Source Builds
 
 <h3><img src="assets/heed.png" width="26" height="26" align="absmiddle" alt=""> &nbsp;<a href="https://github.com/jakeantelis/heed-explain">Heed</a> &nbsp;<code>Security · macOS · Web · MIT</code></h3>
